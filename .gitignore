@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+*.local
+
+# Build output
+dist/
+
+# Local database files
+*.db
+*.db-journal
+
+# Local tooling
+.codex
+.DS_Store
